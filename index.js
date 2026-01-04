@@ -8,11 +8,25 @@ const characters = [
   "|",":",";","<",">",".","?","/"
 ];
 
-let password1El = document.getElementsByClassName("password1")
-let password2El = document.getElementsByClassName("password2")
+let password1El = document.getElementById("passwordCard1")
+let password2El = document.getElementById("passwordCard2")
+
+function start() {
+    password1El.textContent = generatePassword()
+    password2El.textContent = generatePassword()
+}
 
 function generatePassword() {
-    for(let i = 0; i < characters.length; i++){
-
+    let length = 15
+    let n = characters.length
+    let temp = ""
+    let temp1 = ""
+    for(let i = 0; i < length; i++){
+        temp += characters[Math.floor(Math.random() * n)]
+        temp1 += characters[Math.floor(Math.random() * n)]
     }
+    password1El.textContent = temp
+    password2El.textContent = temp1
+
 }
+

@@ -58,7 +58,21 @@ button {
     gap: 16px;
 }
 
-#passwordCard {
+#passwordCard1 {
+    background: #1b263b;
+    text-align: center;
+    color: #6cff8d;
+    padding: 14px 18px;
+    border-radius: 8px;
+    min-width: 220px;
+    font-family: 'Inter', monospace;
+    font-size: 16px;
+    letter-spacing: 0.5px;
+    user-select: none;
+    font-weight: lighter;
+}
+
+#passwordCard2 {
     background: #1b263b;
     text-align: center;
     color: #6cff8d;
